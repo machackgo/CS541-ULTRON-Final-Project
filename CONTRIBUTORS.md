@@ -12,7 +12,7 @@ WPI CS/DS 541 Deep Learning, Fall 2026, team ULTRON. Each member's responsibilit
 ## About GitHub's Contributors panel
 GitHub's sidebar lists the accounts that authored or co-authored commits **in this repository**. It does not list the research team.
 - **Teammates.** Their code and commit histories are in their own repositories (linked above), so they do not appear there.
-- **The AI assistant.** Two early commits (`701de65`, `23cf66c`) carry a co-author line for the AI coding assistant that helped prepare the release. That use is disclosed in the final report's AI-use appendix and in the README.
+- **The AI assistant.** AI coding assistants helped prepare this release, under the team lead's direction and review. Their use is disclosed in the final report's AI-use appendix and in the README. On 2026-12-09 the AI co-author lines were removed from the messages of the two original commits. Each commit's files, authors and dates were left unchanged, and the disclosure itself is unchanged.
 
 The table above is the authoritative record of who did the research.
 
