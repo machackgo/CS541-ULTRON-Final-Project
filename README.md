@@ -12,6 +12,16 @@ WPI CS/DS 541 Deep Learning, Fall 2026 (Prof. Murai) · Team ULTRON
 | **Artifact index** | [`PUBLICATION_AND_ARTIFACT_INVENTORY.md`](PUBLICATION_AND_ARTIFACT_INVENTORY.md): every code, model, report and record, its location and visibility, and instructor access to private material · [`mubashir_27b/ARTIFACT_CLASSIFICATION.md`](mubashir_27b/ARTIFACT_CLASSIFICATION.md): which 27B research files are public or private, and why |
 | **This repository** | Public research release: the complete 27B implementation (Apache-2.0), team documentation, and every member's findings with credit. Teammates' code is **linked** to their own repositories, not copied, until they choose a licence |
 
+## Research team
+| | Member | Track | Main contributions | GitHub |
+|---|---|---|---|---|
+| 🧭 | **Mohammed Mubashir Uddin Faraz**, team lead | 27B | Layer-streamed FP8 teacher scoring, bucketed-KL distillation, deterministic two-GPU QLoRA, sandboxed evaluation, S/D1/D2-pilot adapters | [@machackgo](https://github.com/machackgo) |
+| 🔬 | **Mina Fahmy** | 4B | Termination training (revised D2), teacher scoring and stop-candidate probing, the shared MBPP protocol | [@minakfahmy](https://github.com/minakfahmy) |
+| 📊 | **Janhavi Gajanan Belnekar** | 0.6B and 1.7B | Small-model T0/S/D1/D2 pipeline, paired-bootstrap statistics, independent re-grading | see [CONTRIBUTORS.md](CONTRIBUTORS.md) |
+| ⚡ | **Sandhia Maheshwari** | Distillation efficiency | Data preparation and licence screening, teacher-generated distillation, generation-efficiency study | [@Sandhia21](https://github.com/Sandhia21) |
+
+The research is the work of these four students. Full credit, with each member's original repository, is in [`CONTRIBUTORS.md`](CONTRIBUTORS.md).
+
 > **Read this first.** All results are **exploratory**.
 > - The registered confirmatory evaluation (K = 2) was **not completed**, so no hypothesis was tested confirmatorily.
 > - The tracks use different models, budgets and, in two cases, different benchmarks. Results are compared **within a track only** and are never pooled.
