@@ -97,3 +97,43 @@ lists `tools/kd_teacher.py` among the hashed scoring files. The exported tests d
   teacher metadata in `kd/pins/`. `verlx/` now has 111 files.
 - **Updated:** the licence paragraph of `THIRD_PARTY_NOTICES.md`. The licence review is complete.
 - **Unchanged:** all other files in `verlx/`.
+
+## Expansion from `kd/p58-lead` (2026-12-09)
+
+**Source.** 85 files were added from branch `kd/p58-lead` (commit `557d3b8`), read with `git show` only. They pass the
+rule of the original export: owner research code that runs and tests without the protocol modules or private data.
+Files present in both places keep the reviewed export version above. `verlx/` now has 196 files.
+
+**Added.**
+
+| Group | Files |
+|---|---|
+| Harness | `verlx_harness/`: `p0.py`, `p1score.py`, `devcheck.py`, `p3failure.py`, `p3forensics.py`, `p3stats.py` |
+| KD tools | `tools/`: `kd_drive.py`, `kd_traces.py`, `kd_dev_eval_items.py`, `kd_dev_resume.py`, `kd_lineage.py`, `kd_pilot_split.py`, `kd_sg2_plan.py`, `kd_sg2_sizing.py`, `lcb_parity.py` |
+| Benchmark and systems tools | `tools/`: `p2_grade.py`, `p2_diag_regrade.py`, `p2_static_validate.py`, `p3_analyze.py`, `p3_budget_forensics.py`, `p3inf_analyze.py`, `p3inf1b_analyze.py`, `p3inf_merge_shards.py`, `p3inf_probe.py`, `frontier_run.py`, `frontier_cli_run.py`, `frontier_retry_report.py`, `gpuperf_bench.py`, `gpuperf_compare.py`, `sdgen_bench.py`, `sdgen_compute_model.py`, `sdgen_scope_model.py`, `swepro_decode_speed.py`, `swepro_pilot.py`, `swepro_qual.py`, `swepro_scan.py` |
+| Tests (12 modules, 161 tests) | `test_frontier_cli_run`, `test_gpuperf_batched`, `test_graders_data`, `test_hf_prefill`, `test_kd_drive_eval`, `test_kd_lineage`, `test_kd_pilot_split`, `test_kd_sg2_extend_sizing`, `test_kd_sg2_plan`, `test_kd_traces_interim`, `test_kdloss`, `test_sdgen` |
+| Third party | `tests/lcb_official/official_lcb_testing_util.py` (verbatim LiveCodeBench checker) and its MIT `LICENSE`. `tools/lcb_parity.py` uses it. |
+| Job scripts | `slurm/kd_common.sh`; 33 `.sbatch` files for the public tools (KD eval and trace generation, P1/P2/P3 generation and grading, SD-gen, GPU throughput, SWE-bench Pro); `slurm/cpu_shim/` (two empty import shims for CPU jobs) |
+
+**Changed on the way in.** Each changed code string was found by an AST comparison of source and copy.
+
+- **Identifiers.**
+  - Cluster job ids were replaced by `<job-id>`, and node names by `<gpu-node>` / `<cpu-node>`.
+  - In the job scripts, the `#SBATCH` account, partition and node-exclusion lines are removed. Set `SBATCH_ACCOUNT` /
+    `SBATCH_PARTITION` and pass `--exclude` yourself.
+  - Log paths are relative, and the scratch root is `${KD_SCRATCH}` instead of a user path.
+  - Outside the job scripts, only comments, docstrings and these strings changed:
+    - the provenance labels of `tools/sdgen_compute_model.py`, whose numbers are unchanged;
+    - the `--heldout-sha256` help text of `tools/kd_drive.py`.
+- **Redacted digests.**
+  - The held-out candidate superset abbreviation is now `<redacted>`, in `tools/kd_drive.py` and `slurm/kd_drive_dev_eval*.sbatch`. This is the same value redacted in `kd/isolation.py`.
+  - The frozen inference configuration digest is now `REDACTED-IN-PORTFOLIO-EXPORT`, in five job scripts. This is the same value redacted in `bench/gpu_wiring.py`. Those scripts therefore refuse to start, failing closed like `gpu_wiring.py`.
+- **Unchanged.** Research logic, thresholds, seeds and numeric constants.
+
+**Not runnable here, by design.**
+- `kd_drive.py smoke` and `kd_traces.py synthetic` are CPU self-tests that need the unexported `kd/smoke.py`.
+- `kd_common.sh`'s `kd_teacher_integrity` calls the unexported `tools/kd_teacher.py`.
+- The P2/P3 tools need the private dev items and runs.
+- The GPU tools need the cluster and the models.
+
+**Test command (unchanged).** `python -m unittest discover -s tests` gives 501 tests, OK, 1 skipped (Linux-only).

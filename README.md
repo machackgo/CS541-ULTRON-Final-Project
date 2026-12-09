@@ -9,6 +9,7 @@ WPI CS/DS 541 Deep Learning, Fall 2026 (Prof. Murai) · Team ULTRON
 | **Final report** | Submitted to the course (co-authored; not redistributed here). The public 27B reports are in [`mubashir_27b/reports/`](mubashir_27b/reports/) |
 | **27B code (public)** | [github.com/machackgo/ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) |
 | **Models** | [Model inventory](#8-models) · [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) |
+| **Artifact index** | [`PUBLICATION_AND_ARTIFACT_INVENTORY.md`](PUBLICATION_AND_ARTIFACT_INVENTORY.md): every code, model, report and record, its location and visibility, and instructor access to private material · [`mubashir_27b/ARTIFACT_CLASSIFICATION.md`](mubashir_27b/ARTIFACT_CLASSIFICATION.md): which 27B research files are public or private, and why |
 | **This repository** | Public research release: the complete 27B implementation (Apache-2.0), team documentation, and every member's findings with credit. Teammates' code is **linked** to their own repositories, not copied, until they choose a licence |
 
 > **Read this first.** All results are **exploratory**.
@@ -146,7 +147,7 @@ Code: [`mubashir_27b/`](mubashir_27b/) (full implementation) · upstream [ULTRON
 **Evaluation infrastructure.**
 - Apptainer sandbox with no network, no home directory, a seccomp deny-list and rlimits.
 - Write-once evaluation manifests, held-out isolation and pre-registered decision rules enforced in code.
-- 640 public CPU tests.
+- 801 public CPU tests (Stage 1 289, toy demo 11, KD library 501), all passing.
 
 **Key finding: the teacher's stop signal is nearly binary.**
 - p(`</think>`) ≥ 0.999 at all 27 natural closes, but a median of 1.6 × 10⁻⁶ at the best earlier candidate.
@@ -331,7 +332,7 @@ The registered K = 2 evaluation of the 27B adapters was not completed, and their
 ## 9. Reproducibility
 | Track | Code here | Can rerun from this repository |
 |---|---|---|
-| 27B | Trainer, losses, teacher streaming and scoring, grader, harness, 640 CPU tests | CPU tests: yes. Training and evaluation need A30-class GPUs, the 173 GB teacher and Slurm |
+| 27B | Trainer, losses, teacher streaming and scoring, grader, harness, pilot and benchmark tools, sanitized Slurm job scripts, 801 CPU tests | CPU tests: yes. Training and evaluation need A30-class GPUs, the 173 GB teacher and Slurm |
 | 4B | Training, scoring, D2 probing and evaluation scripts; per-problem saved outputs | Natural-stop counts recompute from the saved files. Training needs a GPU |
 | 1.7B / 0.6B | Full T0 → S → D1 → bootstrap pipeline; D2 script; re-grade tool; task file | Code only. One 24 GB GPU per run |
 | Efficiency | Data preparation, teacher generation, training, inference, comparison; 42 unit tests | Unit tests: yes (40 of 42 here). Correctness scoring was not run |
