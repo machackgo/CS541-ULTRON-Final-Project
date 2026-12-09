@@ -2,17 +2,17 @@
 
 WPI CS/DS 541 Deep Learning, Fall 2026, team ULTRON. Each member's responsibilities below follow the final report (Appendix J) and the code in this repository.
 
-| Member | GitHub | Directory | Responsibilities |
-|---|---|---|---|
-| **Mohammed Mubashir Uddin Faraz** (team lead) | [`machackgo`](https://github.com/machackgo) | `mubashir_27b/` | 27B ULTRON models: S, D1 and D2-pilot QLoRA training of Qwen3.8-27B; the distillation infrastructure; the evaluation harness and sandboxed grader; the exploratory 27B comparison; model release on Hugging Face; assembly of the team report and this repository |
-| **Sandhia Maheshwari** | [`Sandhia21`](https://github.com/Sandhia21) | `` in [Sandhia's repository](https://github.com/Sandhia21/d1) | Paired D1 coding-efficiency pilot (Qwen2.5-Coder-1.5B student, 7B teacher): baseline inference, distillation data preparation, teacher generation, student training workflow, distilled inference, paired output audit, EvalPlus scoring preparation and sandbox isolation testing. Functional correctness was not yet scored. |
-| **Janhavi Gajanan Belnekar** | [`Janhavi30052002`](https://github.com/Janhavi30052002) (see note) | `` in Janhavi's course code package (not public) | 0.6B and 1.7B experiments (T0, S, D1, verification-only D2) with the shared Qwen3-8B teacher; Part 1 Qwen2.5-Coder baseline; paired-bootstrap statistics; D2 analysis; independent re-grading of Mina's saved 4B T0/S/D1 answers with her shared grader |
-| **Mina Fahmy** | [`minakfahmy`](https://github.com/minakfahmy) | `` in [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation) | 4B experiments on Qwen3-4B-Thinking-2507: T0, S, D1 and revised-D2 training and evaluation; teacher scoring; candidate stopping-point inspection and probing; the shared 50-task MBPP file |
+| Member | GitHub | In this repository | Original code | Research contribution |
+|---|---|---|---|---|
+| **Mohammed Mubashir Uddin Faraz** (team lead) | [`machackgo`](https://github.com/machackgo) | [`mubashir_27b/`](mubashir_27b/): full implementation | [ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) | 27B track: S, D1 and D2-pilot QLoRA training of Qwen3.8-27B; layer-streamed FP8 teacher scoring and qualification; bucketed KL; deterministic two-GPU training and checkpoint recovery; evaluation harness and sandboxed grader; exploratory 27B comparison; Hugging Face releases; team coordination and report assembly |
+| **Mina Fahmy** | [`minakfahmy`](https://github.com/minakfahmy) | [`mina_4b/`](mina_4b/): methodology and results | [verl-x-termination-distillation](https://github.com/minakfahmy/verl-x-termination-distillation) | 4B track on Qwen3-4B-Thinking-2507: T0, S, D1 and revised-D2 training and evaluation; teacher scoring; stop-candidate inspection and probing; the shared 50-task MBPP file and protocol |
+| **Janhavi Gajanan Belnekar** | [`Janhavi30052002`](https://github.com/Janhavi30052002) (see note) | [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/): methodology and results | course code package (private submission) | 0.6B and 1.7B tracks (T0, S, D1, verification-only D2) with the Qwen3-8B teacher; Part 1 Qwen2.5-Coder baseline; paired-bootstrap statistics; independent re-grading of the 4B answers |
+| **Sandhia Maheshwari** | [`Sandhia21`](https://github.com/Sandhia21) | [`sandhia_d1/`](sandhia_d1/): methodology and results | [d1](https://github.com/Sandhia21/d1) | Distillation-efficiency track (Qwen2.5-Coder-1.5B student, 7B teacher): data preparation and licence screening, teacher generation, student training, distilled inference, paired efficiency evaluation, EvalPlus scoring preparation and sandbox isolation testing (functional correctness not yet scored) |
 
 ## How the GitHub identities were verified
 - **machackgo:** the repository owner.
-- **minakfahmy:** profile name "Mina K. Fahmy". This account owns `minakfahmy/verl-x-termination-distillation`, which is the source of `` in [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation), and invited the team lead to it.
-- **Sandhia21:** the account the team lead gave. Profile name "Sandhia Maheshwari"; owner of `Sandhia21/d1`, which is the source of `` in [Sandhia's repository](https://github.com/Sandhia21/d1). Her commits in that repository are linked to a second account, `sandhia2024`.
+- **minakfahmy:** profile name "Mina K. Fahmy". This account owns `minakfahmy/verl-x-termination-distillation`, the source of the 4B track (documented in `mina_4b/`), and invited the team lead to it.
+- **Sandhia21:** the account the team lead gave. Profile name "Sandhia Maheshwari"; owner of `Sandhia21/d1`, the source of the efficiency track (documented in `sandhia_d1/`). Her commits in that repository are linked to a second account, `sandhia2024`.
 - **Janhavi30052002 (note):** profile name "Janhavi Belnekar", with an M.S. in AI at Worcester Polytechnic Institute in the profile README. Janhavi has not yet confirmed this username herself.
 
 ## Commit history and attribution

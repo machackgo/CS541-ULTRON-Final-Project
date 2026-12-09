@@ -333,7 +333,7 @@ cd verlx && python -m unittest discover -s tests                # distillation l
 
 The teammates' small-model tracks are their own work and are not in this repository. See [`CONTRIBUTORS.md`](CONTRIBUTORS.md).
 
-The code was written by the lead author with AI coding assistants (Anthropic Claude models) working under his direction and review. Independent AI reviews were used as an additional check. The public release was approved by the course instructor and all four team members, as reported by the lead author.
+The code was written by the lead author with AI coding assistants working under his direction and review. Independent AI reviews were used as an additional check. The public release was approved by the course instructor and all four team members, as reported by the lead author.
 
 ## Licences
 

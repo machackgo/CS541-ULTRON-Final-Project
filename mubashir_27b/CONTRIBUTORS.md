@@ -13,7 +13,7 @@ The teammates' own small-model code, adapters, raw outputs and evaluation files 
 in this repository. Their summary MBPP results (T0 and D1, F and U counts) are reported in the README (Results § 4),
 credited to them, with their permission as confirmed by the lead author on 2026-12-06.
 
-**AI assistance.** The code and documents were written with AI coding assistants (Anthropic Claude models) working
+**AI assistance.** The code and documents were written with AI coding assistants working
 under the lead author's direction and review. Independent AI reviews were used as an additional check.
 
 **Release.** The public release was approved by the course instructor and by all four team members, as reported by the

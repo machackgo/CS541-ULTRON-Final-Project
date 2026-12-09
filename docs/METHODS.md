@@ -19,7 +19,7 @@ More natural stopping is **not** better code by itself. The trade-off between U,
 | T0 | none | none | 4B, 1.7B, 0.6B (no matched T0 at 27B) |
 | S | Student's own verified (test-passing) traces | CE | 27B, 4B, 1.7B, 0.6B |
 | D1 | The same rows, in the same order | 0.75 CE + 0.25 bucketed forward KL (teacher top-k + `</think>` bucket + tail). Top-64 at 27B and 4B; top-16 at 0.6B/1.7B. | 27B, 4B, 1.7B, 0.6B |
-| D1 (efficiency pilot) | Teacher-generated responses to CodeSearchNet prompts | CE on teacher outputs (sequence-level distillation) | `` in [Sandhia's repository](https://github.com/Sandhia21/d1) |
+| D1 (efficiency pilot) | Teacher-generated responses to CodeSearchNet prompts | CE on teacher outputs (sequence-level distillation) | [Sandhia's repository](https://github.com/Sandhia21/d1) (see `sandhia_d1/`) |
 | D2-pilot | Same rows as D1 | D1 loss with the `</think>` CE weight ×4/3 | 27B |
 | Revised D2 | Rows cut at a teacher-shortlisted earlier stop (≥ 64-token spacing, ≥ 4 candidates, top-3 shortlist, no floor) | D1 loss | 4B |
 | Verification-only D2 | Rows cut at the earliest line end where a forced answer passes the training tests (≥ 64 apart, ≥ 64 in, ≥ 32 before the stop) | D1 loss | 0.6B, 1.7B |

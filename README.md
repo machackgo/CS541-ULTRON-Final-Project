@@ -153,7 +153,7 @@ Code: [`mubashir_27b/`](mubashir_27b/) (full implementation) · upstream [ULTRON
 - **0 of 44** traces met the registered rule, so the registered D2 was **withdrawn before training**.
 
 ### 5.2 Mina Fahmy: 4B track
-Code: [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation) (`minakfahmy/verl-x-termination-distillation`, branch `4b-termination-distillation_Mina_Fahmy`)
+Documentation: [`mina_4b/`](mina_4b/) · code: [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation) (branch `4b-termination-distillation_Mina_Fahmy`)
 
 **Models.**
 - Student `Qwen/Qwen3-4B-Thinking-2507` @`768f209d`.
@@ -174,7 +174,7 @@ Code: [Mina's repository](https://github.com/minakfahmy/verl-x-termination-disti
 - Per-problem saved outputs are included.
 
 ### 5.3 Janhavi Gajanan Belnekar: 0.6B and 1.7B tracks
-Code: Janhavi's course code package (not public); results as reported in her README
+Documentation: [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/) · code: her course code package (private submission); results as reported by the author
 
 **Models.**
 - Students `Qwen/Qwen3-0.6B` @`c1899de2` and `Qwen/Qwen3-1.7B` @`70d244cc`.
@@ -192,7 +192,7 @@ Code: Janhavi's course code package (not public); results as reported in her REA
 **Independent check.** Janhavi re-graded Mina's saved 4B T0/S/D1 answers with her grader, and they matched.
 
 ### 5.4 Sandhia Maheshwari: distillation and efficiency track
-Code: [Sandhia's repository](https://github.com/Sandhia21/d1) (`Sandhia21/d1`)
+Documentation: [`sandhia_d1/`](sandhia_d1/) · code: [Sandhia's repository](https://github.com/Sandhia21/d1)
 
 **Data and licensing.**
 - CodeSearchNet Python v2 prompts, split by upstream partition and repository.
@@ -363,7 +363,7 @@ Authors' original commit histories are in their own repositories (linked above a
 - **Teammates' models** will be linked from their own Hugging Face accounts when they publish them. No teammate weights are redistributed.
 - **Data:** MBPP, MBPP+, CodeContests (CC-BY-4.0) and CodeSearchNet are public benchmarks under their own licences. No sealed or held-out evaluation material is included.
 - **AI assistance:**
-  - The team lead used AI coding assistants (Anthropic Claude models) to build the 27B code and to write this documentation from the members' own code and reports.
-  - Each teammate's tool use is described in their own reports.
+  - AI coding assistants were used, under the team lead's direction and review, to develop the 27B code and to draft this documentation from the members' own code and reports.
+  - The course-required AI-use disclosure for the whole project is in the final report (Appendix K). Each teammate's tool use is described in their own reports.
 
 *Selected references:* Hinton et al. (2015); Kim & Rush (2016); Zelikman et al. (2022, STaR); Muennighoff et al. (2025, s1); Austin et al. (2021, MBPP); Li et al. (2022, CodeContests); Liu et al. (2023, EvalPlus); Hu et al. (2022, LoRA); Dettmers et al. (2023, QLoRA). Full bibliography in the final report.

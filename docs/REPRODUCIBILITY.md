@@ -29,7 +29,7 @@ No GPU training or evaluation was launched for this submission.
 |---|---|---|
 | 27B | 24 GB A30-class GPUs; `Qwen/Qwen3.8-27B` at the pinned revision; the 173 GB FP8 teacher; Slurm | `mubashir_27b/docs/REPRODUCE.md`, `mubashir_27b/slurm/`, `mubashir_27b/verlx/slurm/` |
 | 0.6B / 1.7B | One 24 GB GPU per run; Qwen3-0.6B/1.7B/8B; MBPP from Hugging Face | `README.md` in Janhavi's course code package (not public). `turing_term.py`, then `turing_d2.py`. Set your own Slurm account. |
-| 4B | One GPU with enough memory for Qwen3-4B training and for Qwen3-8B scoring | `` in [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation): `generate_s_rollouts.py` → `train_s.py` → `score_d1_teacher.py` → `prepare_d1.py` → `train_d1.py` → `inspect_d2_stops.py` → `probe_d2.py` → `score_d2_teacher.py` → `train_d2.py` → `evaluate_*.py` |
+| 4B | One GPU with enough memory for Qwen3-4B training and for Qwen3-8B scoring | [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation) (see `mina_4b/`): `generate_s_rollouts.py` → `train_s.py` → `score_d1_teacher.py` → `prepare_d1.py` → `train_d1.py` → `inspect_d2_stops.py` → `probe_d2.py` → `score_d2_teacher.py` → `train_d2.py` → `evaluate_*.py` |
 | Efficiency pilot | A30 GPU; Slurm; the CodeSearchNet archive; her train and validation JSONL (in her repository) | `README.md` in [Sandhia's repository](https://github.com/Sandhia21/d1) |
 
 ## Cannot be rerun or re-verified from this repository

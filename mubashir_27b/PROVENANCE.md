@@ -9,3 +9,5 @@
 | Licence | Apache-2.0 (`LICENSE`, `NOTICE`; third-party notices in `verlx/THIRD_PARTY_NOTICES.md`) |
 | Release review | This tree is the already-published public release. Nothing was added from the private research workspace. |
 | Imported | 2026-12-09 |
+
+**Documentation edit (2026-12-09).** In `ULTRON_VERLX_README.md` and `CONTRIBUTORS.md`, the AI-assistant product name was removed from the AI-assistance sentence. The disclosure itself is unchanged, and no code, result or other file was modified.
