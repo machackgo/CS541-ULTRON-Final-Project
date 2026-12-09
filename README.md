@@ -336,7 +336,7 @@ The registered K = 2 evaluation of the 27B adapters was not completed, and their
 | 1.7B / 0.6B | Full T0 → S → D1 → bootstrap pipeline; D2 script; re-grade tool; task file | Code only. One 24 GB GPU per run |
 | Efficiency | Data preparation, teacher generation, training, inference, comparison; 42 unit tests | Unit tests: yes (40 of 42 here). Correctness scoring was not run |
 
-Commands and environments: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md). Methods: [`docs/METHODS.md`](docs/METHODS.md). Verification levels: [`docs/RESULTS.md`](docs/RESULTS.md). File provenance: [`docs/INVENTORY.md`](docs/INVENTORY.md).
+Commands and environments: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md). Methods: [`docs/METHODS.md`](docs/METHODS.md). Verification levels: [`docs/RESULTS.md`](docs/RESULTS.md).
 
 ## 10. Future directions
 These are planned; none is completed:
