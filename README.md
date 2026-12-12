@@ -3,6 +3,17 @@
 **Self-training, teacher distillation and termination training for code-reasoning language models, from 0.6B to 27B parameters.**
 WPI CS/DS 541 Deep Learning, Fall 2026 (Prof. Murai) · Team ULTRON
 
+<!-- ultron-nav -->
+> **ULTRON repositories.** For the complete, current project, use [CS541-ULTRON-Team-Research](https://github.com/machackgo/CS541-ULTRON-Team-Research).
+>
+> | Repository | Role |
+> |---|---|
+> | [CS541-ULTRON-Team-Research](https://github.com/machackgo/CS541-ULTRON-Team-Research) | **Start here.** Complete team project: all four tracks, team models, report artifact map |
+> | [ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) | Original 27B code release and model documentation (the team repository contains a superset of this code) |
+> | [CS541-ULTRON-Final-Project](https://github.com/machackgo/CS541-ULTRON-Final-Project) *(this repository)* | Earlier public team release, kept for its history; superseded by the team repository |
+> | [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) | Released LoRA adapters: the 27B models and Mina Fahmy's 4B models (credited to her) |
+<!-- /ultron-nav -->
+
 | | |
 |---|---|
 | **Authors** | **Mohammed Mubashir Uddin Faraz** (team lead, 27B track) · **Mina Fahmy** (4B track) · **Janhavi Gajanan Belnekar** (0.6B and 1.7B tracks) · **Sandhia Maheshwari** (distillation-efficiency track) |
